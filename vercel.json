@@ -1,0 +1,25 @@
+{
+    "version": 2,
+    "routes": [
+        {
+            "src": "/api/auth",
+            "dest": "/api/auth.js"
+        },
+        {
+            "src": "/api/questions",
+            "dest": "/api/questions.js"
+        },
+        {
+            "src": "/api/results",
+            "dest": "/api/results.js"
+        },
+        {
+            "src": "/api/stats",
+            "dest": "/api/stats.js"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/index.html"
+        }
+    ]
+}
